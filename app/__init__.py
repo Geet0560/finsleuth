@@ -1,0 +1,1 @@
+"""FinSleuth application package."""

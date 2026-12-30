@@ -1,0 +1,15 @@
+TAG_MAP = {
+    "revenue": ("RevenueFromContractWithCustomerExcludingAssessedTax", "SalesRevenueNet", "Revenues"),
+    "net_income": ("NetIncomeLoss", "ProfitLoss"),
+    "operating_cash_flow": ("NetCashProvidedByUsedInOperatingActivities",),
+    "operating_income": ("OperatingIncomeLoss",),
+    "gross_profit": ("GrossProfit",),
+    "assets": ("Assets",),
+    "equity": ("StockholdersEquity", "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest"),
+    "debt_short": ("ShortTermBorrowings", "LongTermDebtCurrent"),
+    "debt_long": ("LongTermDebtNoncurrent", "LongTermDebt"),
+    "capex": ("PaymentsToAcquirePropertyPlantAndEquipment",),
+    "receivables": ("AccountsReceivableNetCurrent", "AccountsReceivableNet"),
+    "inventory": ("InventoryNet",),
+    "cost_of_revenue": ("CostOfRevenue", "CostOfGoodsAndServicesSold"),
+}

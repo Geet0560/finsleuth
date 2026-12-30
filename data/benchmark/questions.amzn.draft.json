@@ -1,0 +1,783 @@
+[
+  {
+    "case_id": "AMZN-001",
+    "category": "annual_financial_lookup",
+    "question": "What was Amazon's net product sales for the fiscal year ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0d6314c8a120d46a"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$296,266 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-002",
+    "category": "annual_financial_lookup",
+    "question": "What was Amazon's net service sales for the fiscal year ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0d6314c8a120d46a"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$420,658 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-003",
+    "category": "annual_financial_lookup",
+    "question": "What was Amazon's total net sales for the fiscal year ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0d6314c8a120d46a"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$716,924 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-004",
+    "category": "annual_financial_lookup",
+    "question": "What was Amazon's cost of sales for the fiscal year ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0d6314c8a120d46a",
+      "ev-10221a608977f618"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$356,414 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-005",
+    "category": "annual_financial_lookup",
+    "question": "What was Amazon's fulfillment expense for the fiscal year ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0d6314c8a120d46a",
+      "ev-10221a608977f618"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$109,074 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-006",
+    "category": "annual_financial_lookup",
+    "question": "What was Amazon's technology and infrastructure expense for the fiscal year ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0d6314c8a120d46a",
+      "ev-10221a608977f618"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$108,521 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-007",
+    "category": "annual_financial_lookup",
+    "question": "What was Amazon's operating income for the fiscal year ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0d6314c8a120d46a",
+      "ev-75c168c3c64deb52",
+      "ev-c407f596af466aec"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$79,975 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-008",
+    "category": "annual_financial_lookup",
+    "question": "What was Amazon's net income for the fiscal year ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0d6314c8a120d46a",
+      "ev-1fdd040ae32b4ab1",
+      "ev-5c437e77900fd642",
+      "ev-7a9833e47ba67b4f",
+      "ev-c407f596af466aec"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$77,670 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-009",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's net product sales for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-938a83ab759da869"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$74,058 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-010",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's net service sales for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-938a83ab759da869"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$106,111 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-011",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's total net sales for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-938a83ab759da869"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$180,169 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-012",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's cost of sales for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-938a83ab759da869",
+      "ev-edd2980b97b5191a"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$88,670 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-013",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's fulfillment expense for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-938a83ab759da869",
+      "ev-edd2980b97b5191a"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$27,679 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-014",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's technology and infrastructure expense for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-938a83ab759da869",
+      "ev-edd2980b97b5191a"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$28,962 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-015",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's operating income for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-6e4a98c8a27a5664",
+      "ev-938a83ab759da869",
+      "ev-adb23c0f51164b50"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$17,422 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-016",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's net income for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-4d4e6cee69b03781",
+      "ev-66b591cbbdc37392",
+      "ev-6e4a98c8a27a5664",
+      "ev-938a83ab759da869",
+      "ev-a066d793ba37ade3"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$21,187 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-017",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's net product sales for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-ff16d0489e6d4c40"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$71,304 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-018",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's net service sales for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-ff16d0489e6d4c40"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$110,215 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-019",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's total net sales for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-ff16d0489e6d4c40"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$181,519 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-020",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's cost of sales for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-9432e61b2245ebae",
+      "ev-ff16d0489e6d4c40"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$87,463 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-021",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's fulfillment expense for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-9432e61b2245ebae",
+      "ev-ff16d0489e6d4c40"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$27,289 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-022",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's technology and infrastructure expense for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-9432e61b2245ebae",
+      "ev-ff16d0489e6d4c40"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$29,567 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-023",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's operating income for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-b8e8d2bebd085d87",
+      "ev-bdba528caec8a259",
+      "ev-ff16d0489e6d4c40"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$23,852 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-024",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's net income for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-b554aedcbdd71b38",
+      "ev-b8e8d2bebd085d87",
+      "ev-f826978ccab78ca7",
+      "ev-fd7307f1d92a487d",
+      "ev-ff16d0489e6d4c40"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$30,255 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-025",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's net product sales for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-ccc83a66ab8ec531"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$77,602 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-026",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's net service sales for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-ccc83a66ab8ec531"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$123,004 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-027",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's total net sales for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-ccc83a66ab8ec531"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$200,606 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-028",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's cost of sales for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-ccc83a66ab8ec531",
+      "ev-ee732dff1b99ba25"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$95,778 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-029",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's fulfillment expense for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-ccc83a66ab8ec531",
+      "ev-ee732dff1b99ba25"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$29,633 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-030",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's technology and infrastructure expense for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-ccc83a66ab8ec531",
+      "ev-ee732dff1b99ba25"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$33,158 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-031",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's operating income for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-6b3f7f503fff0310",
+      "ev-6def6d06a459faf4",
+      "ev-ccc83a66ab8ec531"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$27,461 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-032",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's net income for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-6def6d06a459faf4",
+      "ev-a03c7074a45f9a90",
+      "ev-b3609613092069da",
+      "ev-ccc83a66ab8ec531",
+      "ev-fbfd21bcafd4b309"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$62,647 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-033",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's net product sales for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-c68b397e458583b9"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$75,296 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-034",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's net service sales for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-c68b397e458583b9"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$126,648 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-035",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's total net sales for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-c68b397e458583b9"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$201,944 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-036",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's cost of sales for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-c68b397e458583b9",
+      "ev-dd4c568cb98694f8"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$94,573 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-037",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's fulfillment expense for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-c68b397e458583b9",
+      "ev-dd4c568cb98694f8"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$29,997 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-038",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's technology and infrastructure expense for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-c68b397e458583b9",
+      "ev-dd4c568cb98694f8"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$34,814 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-039",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's operating income for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-6bf5d2f110863417",
+      "ev-c68b397e458583b9",
+      "ev-e104905318617760"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$28,076 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-040",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Amazon's net income for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0b341a40f81ab82c",
+      "ev-0d66ccc9aa508d04",
+      "ev-6bf5d2f110863417",
+      "ev-c68b397e458583b9",
+      "ev-d96d88a01873ca87"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$20,685 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "AMZN-041",
+    "category": "segment_lookup",
+    "question": "What were Amazon North America net sales in fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-10221a608977f618",
+      "ev-c407f596af466aec"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$426,305 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "AMZN-042",
+    "category": "segment_lookup",
+    "question": "What were Amazon International net sales in fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-10221a608977f618",
+      "ev-c407f596af466aec"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$161,894 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "AMZN-043",
+    "category": "segment_lookup",
+    "question": "What were Amazon Web Services net sales in fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-10221a608977f618",
+      "ev-c407f596af466aec"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$128,725 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "AMZN-044",
+    "category": "segment_lookup",
+    "question": "What was Amazon Web Services operating income in fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-75c168c3c64deb52",
+      "ev-c407f596af466aec"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$45,606 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "AMZN-045",
+    "category": "cash_flow_lookup",
+    "question": "How much cash did Amazon report as provided by operating activities in fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-10221a608977f618",
+      "ev-1fdd040ae32b4ab1",
+      "ev-75c168c3c64deb52"
+    ],
+    "filters": {
+      "cik": "0001018724",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$139,514 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "AMZN-046",
+    "category": "candidate_unanswerable",
+    "question": "What was the closing share price on October 15, 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0001018724"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  },
+  {
+    "case_id": "AMZN-047",
+    "category": "candidate_unanswerable",
+    "question": "What was the Wall Street consensus 12-month price target as of December 15, 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0001018724"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  },
+  {
+    "case_id": "AMZN-048",
+    "category": "candidate_unanswerable",
+    "question": "What was the analyst-consensus earnings-per-share forecast for the next fiscal year as of December 15, 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0001018724"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  },
+  {
+    "case_id": "AMZN-049",
+    "category": "candidate_unanswerable",
+    "question": "What market-share percentage did an independent industry tracker estimate for Amazon in the third quarter of 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0001018724"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  },
+  {
+    "case_id": "AMZN-050",
+    "category": "candidate_unanswerable",
+    "question": "What revenue did sell-side analysts forecast for Amazon's next quarter as of December 15, 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0001018724"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  }
+]

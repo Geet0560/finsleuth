@@ -1,0 +1,16 @@
+{
+  "bm25_recall_at_5": 0.33686067019400356,
+  "bm25_precision_at_5": 0.23999999999999994,
+  "bm25_mrr_at_10": 0.46637566137566133,
+  "dense_recall_at_5": 0.15248677248677248,
+  "dense_precision_at_5": 0.12888888888888894,
+  "dense_mrr_at_10": 0.26958553791887124,
+  "hybrid_recall_at_5": 0.37945326278659613,
+  "hybrid_precision_at_5": 0.26222222222222213,
+  "hybrid_mrr_at_10": 0.5078924162257493,
+  "questions_scored": 45,
+  "questions_skipped_unanswerable": 5,
+  "evidence_count": 965,
+  "dense_embeddings_available": true,
+  "embedding_warning": null
+}

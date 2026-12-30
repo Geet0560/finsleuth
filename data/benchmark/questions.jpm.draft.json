@@ -1,0 +1,899 @@
+[
+  {
+    "case_id": "JPM-001",
+    "category": "annual_financial_lookup",
+    "question": "In the selected income-statement data of JPMorgan Chase's 2025 Form 10-K, what was total net revenue (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0cad327d2a3f563d",
+      "ev-5bddc19ca019226d",
+      "ev-698b4716a23401bb",
+      "ev-b68f83952c1e54b0",
+      "ev-e9aa328261a5ee0f"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$182,447 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-002",
+    "category": "annual_financial_lookup",
+    "question": "In the selected income-statement data of JPMorgan Chase's 2025 Form 10-K, what was total noninterest expense (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0cad327d2a3f563d",
+      "ev-33afb4ed2720185a",
+      "ev-5bddc19ca019226d",
+      "ev-6637db71765ce3f2",
+      "ev-698b4716a23401bb",
+      "ev-858be4eac2bce0ab",
+      "ev-a742eecbe84cf41f"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$95,640 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-003",
+    "category": "annual_financial_lookup",
+    "question": "In the selected income-statement data of JPMorgan Chase's 2025 Form 10-K, what was pre-provision profit (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-33afb4ed2720185a",
+      "ev-5bddc19ca019226d",
+      "ev-698b4716a23401bb"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$86,807 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-004",
+    "category": "annual_financial_lookup",
+    "question": "In the selected income-statement data of JPMorgan Chase's 2025 Form 10-K, what was provision for credit losses (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0cad327d2a3f563d",
+      "ev-287e7e367c1f8012",
+      "ev-33afb4ed2720185a",
+      "ev-530090ff152204ad",
+      "ev-5bddc19ca019226d",
+      "ev-698b4716a23401bb",
+      "ev-858be4eac2bce0ab",
+      "ev-a742eecbe84cf41f",
+      "ev-e9aa328261a5ee0f"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$14,212 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-005",
+    "category": "annual_financial_lookup",
+    "question": "In the selected income-statement data of JPMorgan Chase's 2025 Form 10-K, what was income before income tax expense (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-33afb4ed2720185a",
+      "ev-6637db71765ce3f2",
+      "ev-698b4716a23401bb",
+      "ev-c86fa10ceacbc841"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$72,595 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-006",
+    "category": "annual_financial_lookup",
+    "question": "In the selected income-statement data of JPMorgan Chase's 2025 Form 10-K, what was net income (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-00471d8ed17bab24",
+      "ev-0cad327d2a3f563d",
+      "ev-287e7e367c1f8012",
+      "ev-33afb4ed2720185a",
+      "ev-5bddc19ca019226d",
+      "ev-6637db71765ce3f2",
+      "ev-67531141477031a7",
+      "ev-698b4716a23401bb",
+      "ev-7c76be656c1eea07",
+      "ev-9c25c649696e1709",
+      "ev-a05ae3b5dbddd5c6",
+      "ev-aebf106018cdeb52"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$57,048 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-007",
+    "category": "annual_financial_lookup",
+    "question": "In the selected income-statement data of JPMorgan Chase's 2025 Form 10-K, what was diluted earnings per share?",
+    "relevant_chunk_ids": [
+      "ev-5507fdf81dd48450",
+      "ev-5bddc19ca019226d",
+      "ev-6637db71765ce3f2",
+      "ev-698b4716a23401bb"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$20.02 per share",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-008",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's total net revenue for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-29e012bdb554e747",
+      "ev-4de559a9523abfb3",
+      "ev-54548b3b6e0e681c",
+      "ev-944970728e42026f",
+      "ev-da596151f92d903f",
+      "ev-db11c901359f8708"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$49,836 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-009",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's total noninterest expense for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-29e012bdb554e747",
+      "ev-4de559a9523abfb3",
+      "ev-54548b3b6e0e681c",
+      "ev-944970728e42026f",
+      "ev-af9a9122710fdb09",
+      "ev-b7884860040a1c3e",
+      "ev-db11c901359f8708"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$26,850 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-010",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's pre-provision profit for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-29e012bdb554e747",
+      "ev-4de559a9523abfb3",
+      "ev-db11c901359f8708"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$22,986 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-011",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's provision for credit losses for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-1950e754e0f014ad",
+      "ev-29e012bdb554e747",
+      "ev-4de559a9523abfb3",
+      "ev-54548b3b6e0e681c",
+      "ev-944970728e42026f",
+      "ev-af9a9122710fdb09",
+      "ev-b7884860040a1c3e",
+      "ev-b87716f1cd00a13d",
+      "ev-db11c901359f8708"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$2,507 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-012",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's income before income tax expense for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-29e012bdb554e747",
+      "ev-4de559a9523abfb3",
+      "ev-61f0871055df2524",
+      "ev-944970728e42026f"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$20,479 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-013",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's net income for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-058c4ff396da8280",
+      "ev-29e012bdb554e747",
+      "ev-4de559a9523abfb3",
+      "ev-54548b3b6e0e681c",
+      "ev-944970728e42026f",
+      "ev-aa178a78f3b09f3e",
+      "ev-b7884860040a1c3e",
+      "ev-b87716f1cd00a13d",
+      "ev-db11c901359f8708",
+      "ev-eeef3ac000c39aad"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$16,494 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-014",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's diluted earnings per share for the quarter ended March 31, 2026?",
+    "relevant_chunk_ids": [
+      "ev-29e012bdb554e747",
+      "ev-a6893a0fb5bd3d78",
+      "ev-aa178a78f3b09f3e",
+      "ev-db11c901359f8708"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$5.94 per share",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-015",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's total net revenue for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-090830e34bb5f62e",
+      "ev-630c2a537fab31ab",
+      "ev-c2eea75549a1aa68",
+      "ev-e8577757a154ec6b",
+      "ev-ebd1f401e7bf43cd",
+      "ev-f23fb82c1ac55b5d"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$57,347 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-016",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's total noninterest expense for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-090830e34bb5f62e",
+      "ev-630c2a537fab31ab",
+      "ev-c2eea75549a1aa68",
+      "ev-cf6055743ec7d5c5",
+      "ev-d6cef80a0275deef",
+      "ev-ebd1f401e7bf43cd",
+      "ev-f23fb82c1ac55b5d"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$27,316 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-017",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's pre-provision profit for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-090830e34bb5f62e",
+      "ev-c2eea75549a1aa68",
+      "ev-f23fb82c1ac55b5d"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$30,031 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-018",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's provision for credit losses for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-090830e34bb5f62e",
+      "ev-1057da132a605fd9",
+      "ev-630c2a537fab31ab",
+      "ev-c2eea75549a1aa68",
+      "ev-cf6055743ec7d5c5",
+      "ev-d6cef80a0275deef",
+      "ev-ebd1f401e7bf43cd",
+      "ev-f23fb82c1ac55b5d"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$2,515 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-019",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's income before income tax expense for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-090830e34bb5f62e",
+      "ev-e1859d6454a0a5e8",
+      "ev-ebd1f401e7bf43cd",
+      "ev-f23fb82c1ac55b5d"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$27,516 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-020",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's net income for the quarter ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-090830e34bb5f62e",
+      "ev-270183673a0f6e8b",
+      "ev-2f633c6d7beaa971",
+      "ev-630c2a537fab31ab",
+      "ev-a71a9eb8df79b5df",
+      "ev-c2eea75549a1aa68",
+      "ev-cf6055743ec7d5c5",
+      "ev-ebd1f401e7bf43cd",
+      "ev-f23fb82c1ac55b5d"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$21,155 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-021",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's diluted earnings per share for the quarter ended June 30, 2026?",
+    "relevant_chunk_ids": [
+      "ev-330f0a31a121a2c3",
+      "ev-a71a9eb8df79b5df",
+      "ev-c2eea75549a1aa68",
+      "ev-f23fb82c1ac55b5d"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$7.70 per share",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-022",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's total net revenue for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-068ab5b9e10dc76c",
+      "ev-17c92be77925ef09",
+      "ev-278c84bfafd3e141",
+      "ev-4d9e549939ee9e20",
+      "ev-9b87358f65f1868d",
+      "ev-d23a943e69d1a067"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$50,172 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-023",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's total noninterest expense for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-068ab5b9e10dc76c",
+      "ev-10ffe76dd629ae94",
+      "ev-278c84bfafd3e141",
+      "ev-4d82e56fade760e1",
+      "ev-4d9e549939ee9e20",
+      "ev-9b87358f65f1868d"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$27,295 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-024",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's pre-provision profit for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-068ab5b9e10dc76c",
+      "ev-278c84bfafd3e141",
+      "ev-9b87358f65f1868d"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$22,877 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-025",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's provision for credit losses for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-068ab5b9e10dc76c",
+      "ev-168b8daa31ff1199",
+      "ev-278c84bfafd3e141",
+      "ev-4d82e56fade760e1",
+      "ev-4d9e549939ee9e20",
+      "ev-840814b1392ab3da",
+      "ev-9b87358f65f1868d",
+      "ev-d23a943e69d1a067"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$2,743 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-026",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's income before income tax expense for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-10ffe76dd629ae94",
+      "ev-278c84bfafd3e141",
+      "ev-9a722eb6f72e42ce",
+      "ev-9b87358f65f1868d",
+      "ev-bb6f81dea228f5e3"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$20,134 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-027",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's net income for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-068ab5b9e10dc76c",
+      "ev-10ffe76dd629ae94",
+      "ev-195996b602effbfd",
+      "ev-278c84bfafd3e141",
+      "ev-4d82e56fade760e1",
+      "ev-4d9e549939ee9e20",
+      "ev-8a340dd36e75e2f3",
+      "ev-9b87358f65f1868d",
+      "ev-c1c89fd345b0b460"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$15,305 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-028",
+    "category": "quarterly_financial_lookup",
+    "question": "What was JPMorgan Chase's diluted earnings per share for the quarter ended September 30, 2026?",
+    "relevant_chunk_ids": [
+      "ev-068ab5b9e10dc76c",
+      "ev-10ffe76dd629ae94",
+      "ev-195996b602effbfd",
+      "ev-9b87358f65f1868d"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$5.57 per share",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "JPM-029",
+    "category": "segment_lookup",
+    "question": "What was Consumer & Community Banking total net revenue in fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-61e8dec13a12e6ae",
+      "ev-a742eecbe84cf41f",
+      "ev-fb29971ed30d5860"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$76,029 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-030",
+    "category": "segment_lookup",
+    "question": "What was Commercial & Investment Bank total net revenue in fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-a742eecbe84cf41f",
+      "ev-fb29971ed30d5860"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$78,454 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-031",
+    "category": "segment_lookup",
+    "question": "What was Asset & Wealth Management total net revenue in fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-7de9e7a73a08ee11",
+      "ev-a742eecbe84cf41f",
+      "ev-dfd9f71698f460e8",
+      "ev-fb29971ed30d5860"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$24,073 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-032",
+    "category": "segment_lookup",
+    "question": "What was Consumer & Community Banking net income in fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-a742eecbe84cf41f"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$18,245 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-033",
+    "category": "segment_lookup",
+    "question": "What was Commercial & Investment Bank net income in fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-a742eecbe84cf41f"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$27,761 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-034",
+    "category": "segment_lookup",
+    "question": "What was Asset & Wealth Management net income in fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-7de9e7a73a08ee11",
+      "ev-a742eecbe84cf41f"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$6,522 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-035",
+    "category": "segment_lookup",
+    "question": "What return on equity did Consumer & Community Banking report for fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-a742eecbe84cf41f"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "32%",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-036",
+    "category": "segment_lookup",
+    "question": "What return on equity did Commercial & Investment Bank report for fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-a742eecbe84cf41f"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "18%",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-037",
+    "category": "segment_lookup",
+    "question": "What return on equity did Asset & Wealth Management report for fiscal 2025?",
+    "relevant_chunk_ids": [
+      "ev-a742eecbe84cf41f",
+      "ev-dfd9f71698f460e8"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-K",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "40%",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2025-12-31; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-038",
+    "category": "quarterly_segment_lookup",
+    "question": "What was Consumer & Community Banking net revenue for the quarter ended September 30, 2026?",
+    "relevant_chunk_ids": [
+      "ev-0a9a3fde9992721e",
+      "ev-2ca595ab39f51909"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$21,171 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-039",
+    "category": "quarterly_segment_lookup",
+    "question": "What was Commercial & Investment Bank net revenue for the quarter ended September 30, 2026?",
+    "relevant_chunk_ids": [
+      "ev-0a9a3fde9992721e",
+      "ev-2ca595ab39f51909",
+      "ev-8f531d5958209a40"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$22,734 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-040",
+    "category": "quarterly_segment_lookup",
+    "question": "What was Asset & Wealth Management net revenue for the quarter ended September 30, 2026?",
+    "relevant_chunk_ids": [
+      "ev-0a9a3fde9992721e",
+      "ev-2ca595ab39f51909",
+      "ev-9a722eb6f72e42ce",
+      "ev-9f5551774a1658da"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$6,909 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-041",
+    "category": "quarterly_segment_trend",
+    "question": "What year-over-year change in quarterly net revenue did Consumer & Community Banking report in the September 2026 quarter?",
+    "relevant_chunk_ids": [
+      "ev-2ca595ab39f51909",
+      "ev-4d82e56fade760e1",
+      "ev-5c502b35bdf8e316"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "9%",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-042",
+    "category": "quarterly_segment_trend",
+    "question": "What year-over-year change in quarterly net revenue did Commercial & Investment Bank report in the September 2026 quarter?",
+    "relevant_chunk_ids": [
+      "ev-2ca595ab39f51909",
+      "ev-8f531d5958209a40"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "14%",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-043",
+    "category": "quarterly_segment_trend",
+    "question": "What year-over-year change in quarterly net revenue did Asset & Wealth Management report in the September 2026 quarter?",
+    "relevant_chunk_ids": [
+      "ev-2ca595ab39f51909",
+      "ev-9a722eb6f72e42ce",
+      "ev-9f5551774a1658da"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "14%",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-044",
+    "category": "balance_sheet_lookup",
+    "question": "What were JPMorgan Chase period-end loans at September 30, 2026?",
+    "relevant_chunk_ids": [
+      "ev-745255891c6cf693",
+      "ev-78e2e76fe849b89d",
+      "ev-80da9deae6928655",
+      "ev-b04a578252aa9836",
+      "ev-bb6f81dea228f5e3"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$1,584,641 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-045",
+    "category": "balance_sheet_lookup",
+    "question": "What were JPMorgan Chase period-end deposits at September 30, 2026?",
+    "relevant_chunk_ids": [
+      "ev-745255891c6cf693",
+      "ev-78e2e76fe849b89d",
+      "ev-a728753ba6ed8b06",
+      "ev-dda70453456e9698"
+    ],
+    "filters": {
+      "cik": "0000019617",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$2,780,793 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the row and comparison basis."
+  },
+  {
+    "case_id": "JPM-046",
+    "category": "candidate_unanswerable",
+    "question": "What was the closing share price on October 15, 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0000019617"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  },
+  {
+    "case_id": "JPM-047",
+    "category": "candidate_unanswerable",
+    "question": "What was the Wall Street consensus 12-month price target as of December 15, 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0000019617"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  },
+  {
+    "case_id": "JPM-048",
+    "category": "candidate_unanswerable",
+    "question": "What was the analyst-consensus earnings-per-share forecast for the next fiscal year as of December 15, 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0000019617"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  },
+  {
+    "case_id": "JPM-049",
+    "category": "candidate_unanswerable",
+    "question": "What market-share percentage did an independent industry tracker estimate for JPMorgan Chase in the third quarter of 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0000019617"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  },
+  {
+    "case_id": "JPM-050",
+    "category": "candidate_unanswerable",
+    "question": "What revenue did sell-side analysts forecast for JPMorgan Chase's next quarter as of December 15, 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0000019617"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  }
+]

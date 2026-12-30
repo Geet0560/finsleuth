@@ -1,0 +1,914 @@
+[
+  {
+    "case_id": "MSFT-001",
+    "category": "annual_financial_lookup",
+    "question": "What was Microsoft's total revenue for the fiscal year ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0c3cc84b2ce71661",
+      "ev-41a05bbd25af09a3",
+      "ev-753a123eb815b554",
+      "ev-f1d1fc7ca0dbf178"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-K",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$331,839 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-002",
+    "category": "annual_financial_lookup",
+    "question": "What was Microsoft's product revenue for the fiscal year ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-41a05bbd25af09a3",
+      "ev-f1d1fc7ca0dbf178"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-K",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$64,696 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-003",
+    "category": "annual_financial_lookup",
+    "question": "What was Microsoft's service and other revenue for the fiscal year ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-41a05bbd25af09a3",
+      "ev-f1d1fc7ca0dbf178"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-K",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$267,143 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-004",
+    "category": "annual_financial_lookup",
+    "question": "What was Microsoft's gross margin for the fiscal year ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-164e81cc52483a67",
+      "ev-41a05bbd25af09a3",
+      "ev-76ac4fa8909fc75d",
+      "ev-f1d1fc7ca0dbf178"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-K",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$225,465 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-005",
+    "category": "annual_financial_lookup",
+    "question": "What was Microsoft's research and development expense for the fiscal year ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-41a05bbd25af09a3",
+      "ev-684fce3538d2112e",
+      "ev-f1d1fc7ca0dbf178"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-K",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$35,562 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-006",
+    "category": "annual_financial_lookup",
+    "question": "What was Microsoft's operating income for the fiscal year ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0c3cc84b2ce71661",
+      "ev-164e81cc52483a67",
+      "ev-41a05bbd25af09a3",
+      "ev-56f113ee17f3c381",
+      "ev-753a123eb815b554",
+      "ev-76ac4fa8909fc75d",
+      "ev-b823d48d462deec6",
+      "ev-f1d1fc7ca0dbf178"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-K",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$155,237 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-007",
+    "category": "annual_financial_lookup",
+    "question": "What was Microsoft's net income for the fiscal year ended June 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-112e0b925c464605",
+      "ev-14ef6e4d591c9902",
+      "ev-164e81cc52483a67",
+      "ev-21ddaae94bebad63",
+      "ev-419b824da9421108",
+      "ev-41a05bbd25af09a3",
+      "ev-49808ee17217a272",
+      "ev-64d67a9b6955e404",
+      "ev-6cce24fc93ee2e2a",
+      "ev-a8604840908048e8",
+      "ev-d023eb1c91048b08",
+      "ev-e23f590f3ab52584",
+      "ev-f1d1fc7ca0dbf178"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-K",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$133,749 million",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-008",
+    "category": "annual_financial_lookup",
+    "question": "What was Microsoft's diluted earnings per share for the fiscal year ended June 30, 2026?",
+    "relevant_chunk_ids": [
+      "ev-112e0b925c464605",
+      "ev-14ef6e4d591c9902",
+      "ev-164e81cc52483a67",
+      "ev-21ddaae94bebad63",
+      "ev-3d3a58235615e262",
+      "ev-41a05bbd25af09a3",
+      "ev-a8604840908048e8",
+      "ev-f1d1fc7ca0dbf178"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-K",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "$17.95 per share",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2026-06-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-009",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's total revenue for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-3b76f2afe38d3a8b",
+      "ev-9116b7f2f7b85035",
+      "ev-c6f65c5e466764fb",
+      "ev-ce78b4c9325ff1cf"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$77,673 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-010",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's product revenue for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-9116b7f2f7b85035",
+      "ev-ce78b4c9325ff1cf"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$15,922 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-011",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's service and other revenue for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-9116b7f2f7b85035",
+      "ev-ce78b4c9325ff1cf"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$61,751 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-012",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's gross margin for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-25f84a67bec6fa11",
+      "ev-778e759dfe5c4d62",
+      "ev-9116b7f2f7b85035",
+      "ev-ce78b4c9325ff1cf"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$53,630 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-013",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's research and development expense for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-9116b7f2f7b85035",
+      "ev-ce78b4c9325ff1cf",
+      "ev-e13841d3cfa12abc"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$8,146 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-014",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's operating income for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-25f84a67bec6fa11",
+      "ev-3b76f2afe38d3a8b",
+      "ev-3b90893896a640d6",
+      "ev-778e759dfe5c4d62",
+      "ev-9116b7f2f7b85035",
+      "ev-a022818c780b538f",
+      "ev-c6f65c5e466764fb",
+      "ev-ce78b4c9325ff1cf"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$37,961 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-015",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's net income for the quarter ended September 30, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-0a3bd77bca7effe5",
+      "ev-25f84a67bec6fa11",
+      "ev-2a58f4b57ded02a8",
+      "ev-51b7c78f90a0d0b4",
+      "ev-778e759dfe5c4d62",
+      "ev-7fc871733abd3add",
+      "ev-9116b7f2f7b85035",
+      "ev-a451f0cda42c4fb9",
+      "ev-bec0267f799f4acf",
+      "ev-ca1a9c587bd884a4",
+      "ev-ce78b4c9325ff1cf",
+      "ev-f2915e8583ff23eb"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$27,747 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-016",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's diluted earnings per share for the quarter ended September 30, 2025?",
+    "relevant_chunk_ids": [
+      "ev-0a3bd77bca7effe5",
+      "ev-25f84a67bec6fa11",
+      "ev-51b7c78f90a0d0b4",
+      "ev-778e759dfe5c4d62",
+      "ev-9116b7f2f7b85035",
+      "ev-bec0267f799f4acf",
+      "ev-ce78b4c9325ff1cf"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-09-30"
+    },
+    "expected_answer": "$3.72 per share",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-017",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's total revenue for the quarter ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-04c6215af0744eb6",
+      "ev-4e021b46d8e91c55",
+      "ev-953a0c03d965df20",
+      "ev-9cbaa4e798feacb4"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$81,273 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-018",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's product revenue for the quarter ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-4e021b46d8e91c55",
+      "ev-953a0c03d965df20"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$16,451 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-019",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's service and other revenue for the quarter ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-4e021b46d8e91c55",
+      "ev-953a0c03d965df20"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$64,822 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-020",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's gross margin for the quarter ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-25f517ed808523ef",
+      "ev-42f7519fccd808c8",
+      "ev-4e021b46d8e91c55",
+      "ev-953a0c03d965df20"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$55,295 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-021",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's research and development expense for the quarter ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-4e021b46d8e91c55",
+      "ev-953a0c03d965df20",
+      "ev-e9bdd181b5068d1d"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$8,504 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-022",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's operating income for the quarter ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-04c6215af0744eb6",
+      "ev-25f517ed808523ef",
+      "ev-42f7519fccd808c8",
+      "ev-4e021b46d8e91c55",
+      "ev-5c3d5bc6ccae37b7",
+      "ev-8550b73d2eebb42f",
+      "ev-953a0c03d965df20",
+      "ev-9cbaa4e798feacb4"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$38,275 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-023",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's net income for the quarter ended December 31, 2025 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-19b4e1d9e885f426",
+      "ev-25f517ed808523ef",
+      "ev-297928d8de7329c3",
+      "ev-42f7519fccd808c8",
+      "ev-49b2d13652eb0972",
+      "ev-4e021b46d8e91c55",
+      "ev-570c0e36dd25b1a0",
+      "ev-65323952a1fe2add",
+      "ev-c2e3476fd60b108a",
+      "ev-eb17af808fb38a1b",
+      "ev-ec85edbfe3d23909",
+      "ev-ffcbcf80bb8e6d17"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$38,458 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-024",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's diluted earnings per share for the quarter ended December 31, 2025?",
+    "relevant_chunk_ids": [
+      "ev-25f517ed808523ef",
+      "ev-3757167d50307e60",
+      "ev-42f7519fccd808c8",
+      "ev-49b2d13652eb0972",
+      "ev-4e021b46d8e91c55",
+      "ev-c2e3476fd60b108a",
+      "ev-eb17af808fb38a1b",
+      "ev-ec85edbfe3d23909"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2025-12-31"
+    },
+    "expected_answer": "$5.16 per share",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2025-12-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-025",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's total revenue for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-1730600ddab4344b",
+      "ev-91f51683b3388d5c",
+      "ev-d36baf5032f8ea6c",
+      "ev-ee31023880253b14"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$82,886 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-026",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's product revenue for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-91f51683b3388d5c",
+      "ev-ee31023880253b14"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$15,089 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-027",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's service and other revenue for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-91f51683b3388d5c",
+      "ev-ee31023880253b14"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$67,797 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-028",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's gross margin for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-43435e3195cb1ca4",
+      "ev-4395b075b7e15b5d",
+      "ev-91f51683b3388d5c",
+      "ev-ee31023880253b14"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$56,058 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-029",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's research and development expense for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-4649a755e84844f8",
+      "ev-91f51683b3388d5c",
+      "ev-ee31023880253b14"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$8,915 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-030",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's operating income for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-1211f84159604f77",
+      "ev-1730600ddab4344b",
+      "ev-43435e3195cb1ca4",
+      "ev-4395b075b7e15b5d",
+      "ev-91f51683b3388d5c",
+      "ev-b7e833bc984ccf73",
+      "ev-d36baf5032f8ea6c",
+      "ev-ee31023880253b14"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$38,398 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-031",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's net income for the quarter ended March 31, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-3a07bcfda765d19d",
+      "ev-43435e3195cb1ca4",
+      "ev-4395b075b7e15b5d",
+      "ev-51fa642897c26af7",
+      "ev-6a91b9eb0af144a9",
+      "ev-84a24b553ba1d4bd",
+      "ev-85b46510e760ca78",
+      "ev-91f51683b3388d5c",
+      "ev-9232564b55e6dff5",
+      "ev-ac8d7b2bf28c0af2",
+      "ev-c4fb32be7d3a2b86",
+      "ev-d6d53a8a2e422890",
+      "ev-d84a85dcfc125c01"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$31,778 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-032",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's diluted earnings per share for the quarter ended March 31, 2026?",
+    "relevant_chunk_ids": [
+      "ev-3a07bcfda765d19d",
+      "ev-43435e3195cb1ca4",
+      "ev-4395b075b7e15b5d",
+      "ev-898052be30b78cd9",
+      "ev-91f51683b3388d5c",
+      "ev-9232564b55e6dff5",
+      "ev-ac8d7b2bf28c0af2",
+      "ev-c4fb32be7d3a2b86",
+      "ev-d6d53a8a2e422890"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-03-31"
+    },
+    "expected_answer": "$4.27 per share",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-03-31; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-033",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's total revenue for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-363d4a3c7025f20e",
+      "ev-71cb3b06bfbb92a4",
+      "ev-e7e73453269c00eb",
+      "ev-ec1de933b1ae2923"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$92,279 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-034",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's product revenue for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-363d4a3c7025f20e",
+      "ev-e7e73453269c00eb"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$14,631 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-035",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's service and other revenue for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-363d4a3c7025f20e",
+      "ev-e7e73453269c00eb"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$77,648 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-036",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's gross margin for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-204bd54ab0e2daeb",
+      "ev-363d4a3c7025f20e",
+      "ev-e7e73453269c00eb"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$62,559 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-037",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's research and development expense for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-363d4a3c7025f20e",
+      "ev-4410bc3fc4f10ae0",
+      "ev-e7e73453269c00eb"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$9,047 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-038",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's operating income for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-204bd54ab0e2daeb",
+      "ev-363d4a3c7025f20e",
+      "ev-71cb3b06bfbb92a4",
+      "ev-79e7d515a51d479a",
+      "ev-e7e73453269c00eb",
+      "ev-ec1de933b1ae2923"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$45,915 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-039",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's net income for the quarter ended September 30, 2026 (in USD millions)?",
+    "relevant_chunk_ids": [
+      "ev-204bd54ab0e2daeb",
+      "ev-232e7d490d5be2c2",
+      "ev-363d4a3c7025f20e",
+      "ev-3c186e80a208bcd3",
+      "ev-8a92718863c3389e",
+      "ev-95742f591f981ae5",
+      "ev-a3905dddfa8d00ef",
+      "ev-a5819b06983fb029",
+      "ev-ad76567e082a2f04",
+      "ev-adda90f44a0ad4e5",
+      "ev-d8f3fee1f0a9ef6e",
+      "ev-e7e73453269c00eb"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$36,629 million",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-040",
+    "category": "quarterly_financial_lookup",
+    "question": "What was Microsoft's diluted earnings per share for the quarter ended September 30, 2026?",
+    "relevant_chunk_ids": [
+      "ev-204bd54ab0e2daeb",
+      "ev-363d4a3c7025f20e",
+      "ev-3c186e80a208bcd3",
+      "ev-adda90f44a0ad4e5",
+      "ev-d8f3fee1f0a9ef6e",
+      "ev-deac50d8e1b20b99",
+      "ev-e7e73453269c00eb"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$4.92 per share",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the exact row and units."
+  },
+  {
+    "case_id": "MSFT-041",
+    "category": "annual_trend",
+    "question": "For fiscal 2026 compared with fiscal 2025, what percentage revenue growth did Microsoft report?",
+    "relevant_chunk_ids": [
+      "ev-0c3cc84b2ce71661",
+      "ev-164e81cc52483a67",
+      "ev-56f113ee17f3c381",
+      "ev-76ac4fa8909fc75d"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-K",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "18%",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2026-06-30; verify the row and comparison basis."
+  },
+  {
+    "case_id": "MSFT-042",
+    "category": "annual_trend",
+    "question": "For fiscal 2026 compared with fiscal 2025, what percentage growth in gross margin did Microsoft report?",
+    "relevant_chunk_ids": [
+      "ev-164e81cc52483a67",
+      "ev-76ac4fa8909fc75d"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-K",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "16%",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2026-06-30; verify the row and comparison basis."
+  },
+  {
+    "case_id": "MSFT-043",
+    "category": "annual_trend",
+    "question": "For fiscal 2026 compared with fiscal 2025, what percentage growth in operating income did Microsoft report?",
+    "relevant_chunk_ids": [
+      "ev-0c3cc84b2ce71661",
+      "ev-164e81cc52483a67",
+      "ev-56f113ee17f3c381"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-K",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "21%",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2026-06-30; verify the row and comparison basis."
+  },
+  {
+    "case_id": "MSFT-044",
+    "category": "annual_trend",
+    "question": "For fiscal 2026 compared with fiscal 2025, what percentage growth in net income did Microsoft report?",
+    "relevant_chunk_ids": [
+      "ev-112e0b925c464605",
+      "ev-164e81cc52483a67",
+      "ev-21ddaae94bebad63",
+      "ev-a8604840908048e8"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-K",
+      "period_end": "2026-06-30"
+    },
+    "expected_answer": "31%",
+    "review_note": "Assistant-curated from the 10-K filing excerpt for period end 2026-06-30; verify the row and comparison basis."
+  },
+  {
+    "case_id": "MSFT-045",
+    "category": "segment_lookup",
+    "question": "What Microsoft Cloud revenue did Microsoft report for the quarter ended September 30, 2026?",
+    "relevant_chunk_ids": [
+      "ev-5da62fba157d2041"
+    ],
+    "filters": {
+      "cik": "0000789019",
+      "form": "10-Q",
+      "period_end": "2026-09-30"
+    },
+    "expected_answer": "$63.9 billion",
+    "review_note": "Assistant-curated from the 10-Q filing excerpt for period end 2026-09-30; verify the row and comparison basis."
+  },
+  {
+    "case_id": "MSFT-046",
+    "category": "candidate_unanswerable",
+    "question": "What was the closing share price on October 15, 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0000789019"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  },
+  {
+    "case_id": "MSFT-047",
+    "category": "candidate_unanswerable",
+    "question": "What was the Wall Street consensus 12-month price target as of December 15, 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0000789019"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  },
+  {
+    "case_id": "MSFT-048",
+    "category": "candidate_unanswerable",
+    "question": "What was the analyst-consensus earnings-per-share forecast for the next fiscal year as of December 15, 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0000789019"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  },
+  {
+    "case_id": "MSFT-049",
+    "category": "candidate_unanswerable",
+    "question": "What market-share percentage did an independent industry tracker estimate for Microsoft in the third quarter of 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0000789019"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  },
+  {
+    "case_id": "MSFT-050",
+    "category": "candidate_unanswerable",
+    "question": "What revenue did sell-side analysts forecast for Microsoft's next quarter as of December 15, 2026?",
+    "relevant_chunk_ids": [],
+    "filters": {
+      "cik": "0000789019"
+    },
+    "expected_answer": "Not present in the saved SEC filing corpus.",
+    "review_note": "Candidate unanswerable relative to this cached SEC corpus; verify during review."
+  }
+]
